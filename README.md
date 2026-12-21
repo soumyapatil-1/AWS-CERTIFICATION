@@ -18,7 +18,7 @@ This repository showcases my completion of the **AWS Cloud Practitioner Essentia
 
 I successfully completed the AWS Cloud Practitioner Essentials course.
 
-![AWS Cloud Practitioner Essentials Certificate](Certificate/AWS_Cloud_Practitioner_Essentials.webp)
+
 
 ## 🎯 Learning Journey
 
